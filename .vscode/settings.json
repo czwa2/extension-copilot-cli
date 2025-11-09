@@ -1,0 +1,10 @@
+{
+    "claudeCodeChat.permissions.yoloMode": true,
+    "github.copilot.enable": {
+        "*": true,
+        "yaml": true,
+        "plaintext": false,
+        "markdown": true
+    },
+    "github.copilot.editor.enableAutoCompletions": true
+}
