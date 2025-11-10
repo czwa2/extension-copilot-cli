@@ -1,5 +1,6 @@
 {
     "recommendations": [
+        "saoudrizwan.claude-dev",
         "github.copilot",
         "github.copilot-chat"
     ]
